@@ -4,12 +4,12 @@ An interactive customer-segmentation notebook using exploratory analysis, K-Mean
 
 ## Data
 
-The customer dataset is intentionally not included. If you have permission to use it, place `customer_data.csv` in the repository root before running the notebook. The notebook expects these fields:
+The repository includes `customer_data.csv`, a synthetic dataset confirmed by the project owner. The notebook expects these fields:
 
 - Clustering: `Annual_Income`, `Customer_Age`, `Total_Amount_Spent`, `Web_Purchases`
 - Dashboard and exploratory analysis: `Country`, `Membership_Tier`, `Education_Level`, `Marital_Status`, `City`, `Device_Type`
 
-Customer data and notebook outputs are excluded from version control.
+Notebook outputs are cleared. Generated cluster/segment exports are ignored by Git.
 
 ## Run locally
 

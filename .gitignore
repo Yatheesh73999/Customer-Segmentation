@@ -4,6 +4,7 @@ __pycache__/
 
 # Private source data
 customer_data*.csv
+!customer_data.csv
 
 # Local analysis exports
 outputs/
